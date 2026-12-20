@@ -85,3 +85,45 @@ p {
         scale: 1.2;
     }
 }
+
+.estrella {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 8px white, 0 0 15px #ff8ce5;
+    animation: parpadear 2s infinite alternate;
+}
+
+@keyframes parpadear {
+    from {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.8);
+    }
+}
+
+.flotante {
+    position: absolute;
+    color: #ff9cde;
+    font-size: 22px;
+    text-shadow: 0 0 12px #ff42b8;
+    animation: flotar 5s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes flotar {
+    from {
+        transform: translateY(0) rotate(-15deg);
+        opacity: 0.4;
+    }
+    to {
+        transform: translateY(-35px) rotate(15deg);
+        opacity: 1;
+    }
+}
+
