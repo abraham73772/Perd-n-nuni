@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: radial-gradient(
+        circle at center,
+        #35113d,
+        #17091f,
+        #080512
+    );
+    color: white;
+    font-family: Georgia, serif;
+}
+
+.universo {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+h1 {
+    color: #ffb5e8;
+    font-size: 30px;
+    text-shadow: 0 0 15px #ff4db8;
+    z-index: 2;
+}
+
+p {
+    margin-top: 15px;
+    color: #ffd6ef;
+    font-size: 16px;
+    z-index: 2;
+}
+
+.galaxia {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #ffb5ed,
+        #a92bba 20%,
+        #572080 45%,
+        transparent 70%
+    );
+    box-shadow: 0 0 50px #d64bff;
+    animation: girar 15s linear infinite;
+}
+
+.corazon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 65px;
+    filter: drop-shadow(0 0 20px #ff69d4);
+    animation: latir 1.5s infinite;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes latir {
+    0%, 100% {
+        scale: 1;
+    }
+    50% {
+        scale: 1.2;
+    }
+}
