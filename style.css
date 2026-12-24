@@ -126,4 +126,19 @@ p {
         opacity: 1;
     }
 }
+.universo h1,
+.universo p {
+    position: relative;
+    z-index: 2;
+}
 
+.galaxia {
+    top: 58%;
+    left: 50%;
+    margin-left: -140px;
+}
+
+.universo {
+    justify-content: flex-start;
+    padding-top: 12vh;
+}
